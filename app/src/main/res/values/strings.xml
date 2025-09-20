@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TriviaQuiz
+
+        name="help">Help Screen
+        name="menu">Main Menu Screen
+        name="splash">Splash Screen
+        name="settings">Settings Screen
+        name="game">Game Screen
+        name="scores">Scores Screen
+
+
+
+
+    </string>
+</resources>
